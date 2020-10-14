@@ -13,7 +13,7 @@
 * **Making animated feature films is really fun, even more fun in a game engine with realtime rendering + I'm tired of programming, so it would be nice to do a purely creative project.**
 
 * _How long will this take you to complete?_
-* **4-6 months in total. So it will be complete by March 2021 at the latest.**
+* **4-6 months in total. So it will be complete by March 2021 at the latest. My last animated feature film "[I am Nightmare](https://www.youtube.com/watch?v=s1YX8-LegHs)" was 120 minutes long and took me 12 months to make using offline rendering and the slow production process that type of rendering requires.**
 
 * _Where did you learn how to do this?_
 * **I've never even taken a film or animation class. I learned through making things, reading books and the using the internet.**
