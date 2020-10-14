@@ -8,6 +8,8 @@
 * I'll do my best to document the process here.
 * Click the pages on the right side of this wiki to follow along!
 
+![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
+
 **FAQ**
 * _Why are you doing this?_
 * **Making animated feature films is really fun, even more fun in a game engine with realtime rendering + I'm tired of programming, so it would be nice to do a purely creative project.**
