@@ -1,0 +1,10 @@
+### I'll keep track of all the expenses for the making of the film here
+
+## M doll's mega budget is currently $111.24 usd
+
+* Step 1 Expenses
+* $31.50 [creepy doll](https://www.turbosquid.com/3d-models/3d-old-doll-3-model-1367956) model from Turbosquid
+* $6.30 [doll model](https://www.cgtrader.com/3d-models/character/child/wooden-doll) from Cgtrader
+* $14.45 [Mesh transformation](https://assetstore.unity.com/packages/tools/animation/mesh-transformation-120144) Unity asset
+* $28.99 [Clayxels](https://assetstore.unity.com/packages/templates/systems/clayxels-165312) Unity asset
+* $30 [Volumetric blood](https://assetstore.unity.com/packages/vfx/particles/volumetric-blood-fluids-173863) Unity asset
