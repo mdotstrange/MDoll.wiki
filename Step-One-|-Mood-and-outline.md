@@ -4,6 +4,14 @@
 * I make a mental and sometimes on paper inventory of the models, fx, tools, technology I have available to me and will generate the outline using those objects etc as the "box" for my imagination. I won't include things in the outline that I don't have access too or cannot create myself
 * I box my imagination in so it must work within a framework of "do-able" things so I don't run into a wall dreaming up things that I cannot realize on my own with literally no budget
 * The key is to leverage what YOU DO have access to, you do not lament over what you don't have
+* So I decide on the version of Unity I'm going to use for production (2019.4 LTS) I check out and test its capabilities to give me an idea of what I can do with it
+* I played around with Unity and a doll model I have from another project and in 15 minutes I was able to make this
+![M dolls first image](https://github.com/mdotstrange/MDoll/raw/main/_images/mdoll1.jpg)
+
+* I made a small stop motion style script and put it on the actor. After looking at this test I'm confident that I can create a nice looking film with this version of Unity and its built in Standard renderer.
+
+* I check out the assets I have for Unity that might help me with the film as well as look through my other projects to see if there's models I can cannibalize etc
+* Another key here is to not fetishize technique, tools or anything really, the fine details don't matter at all at this point so getting hung up on them here will be sure to make you fail.
 * Then I write an outline for the whole film in my physical notebook like so while listening to the ambience I made on repeat
 ![Example outline page from my notebook](https://github.com/mdotstrange/MDoll/raw/main/_images/Page.jpg)
 * Then I transfer my scene outlines into Scrivener as note cards, I'll edit them a little here to as well, it looks like this
