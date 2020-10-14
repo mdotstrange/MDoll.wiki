@@ -1,1 +1,1 @@
-___**_"A persons advice can only go as far as they've gotten"_**___
+"A persons advice can only go as far as they've gotten"
