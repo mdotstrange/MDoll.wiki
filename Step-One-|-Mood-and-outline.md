@@ -10,8 +10,10 @@
 
 * I made a small stop motion style script and put it on the actor. After looking at this test I'm confident that I can create a nice looking film with this version of Unity and its built in Standard renderer.
 
-* I check out the assets I have for Unity that might help me with the film as well as look through my other projects to see if there's models I can cannibalize etc
-* Another key here is to not fetishize technique, tools or anything really, the fine details don't matter at all at this point so getting hung up on them here will be sure to make you fail.
+![Gif loop of m doll](https://github.com/mdotstrange/MDoll/raw/main/_images/mloop1.gif)
+
+* I check out the assets I have for Unity that might help me with the film as well as look through my other projects to see if there's models I can cannibalize etc so I have a good idea as to what is available for me to use in the film (Robots? Monsters? Cool buildings?)
+* Another key here is to not fetishize technique, tools or anything really, the fine details don't matter at all at this point so getting hung up on them here will be sure to make you fail. You just want to know roughly what you have available to work with.
 * Then I write an outline for the whole film in my physical notebook like so while listening to the ambience I made on repeat
 ![Example outline page from my notebook](https://github.com/mdotstrange/MDoll/raw/main/_images/Page.jpg)
 * Then I transfer my scene outlines into Scrivener as note cards, I'll edit them a little here to as well, it looks like this
