@@ -1,6 +1,11 @@
+
 ### I'll keep track of all the expenses for the making of the film here
 
+
 ## M doll's mega budget is currently $111.24 usd
+![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
+
+***
 
 * **Step 1 Expenses**
 * $31.50 [creepy doll](https://www.turbosquid.com/3d-models/3d-old-doll-3-model-1367956) model from Turbosquid
