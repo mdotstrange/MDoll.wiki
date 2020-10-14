@@ -8,3 +8,5 @@
 * Click the pages on the right side of this wiki to follow along!
 
 **FAQ**
+_* Why are you doing this?_
+* Making animated feature films is really fun, even more fun in a game engine with realtime rendering.
