@@ -1,3 +1,4 @@
+![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll64.png?raw=true)
 ### Where to start?!
 
 * The first thing I do is decide on the mood of the world the film will take place in.
