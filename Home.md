@@ -9,4 +9,14 @@
 
 **FAQ**
 * _Why are you doing this?_
-* Making animated feature films is really fun, even more fun in a game engine with realtime rendering.
+* **Making animated feature films is really fun, even more fun in a game engine with realtime rendering.**
+* _How long will this take you to complete?_
+* **4-6 months in total.**
+* _Where did you learn how to do this?_
+* **I've never even taken a film or animation class. I learned through making things, reading books and the using the internet.**
+* _Do you have a Patreon? Is there a way to donate to help make the film?_
+* **You can support the film by buying my game that makes animations [https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/](on Steam) or by donating using crypto below**
+* Btc 3EfRiJDA3P6TjECqqQga1QzVw1xH9hfEZ3
+* ![Btc address](https://github.com/mdotstrange/MDoll/raw/main/_images/Btc.png)
+* Eth/Erc20 mdotstrange.eth
+* ![Eth address](https://github.com/mdotstrange/MDoll/raw/main/_images/eth.png)
