@@ -13,3 +13,8 @@
 * $14.45 [Mesh transformation](https://assetstore.unity.com/packages/tools/animation/mesh-transformation-120144) Unity asset
 * $28.99 [Clayxels](https://assetstore.unity.com/packages/templates/systems/clayxels-165312) Unity asset
 * $30 [Volumetric blood](https://assetstore.unity.com/packages/vfx/particles/volumetric-blood-fluids-173863) Unity asset
+
+***
+
+* **Step 2 Expenses**
+* $0 I'm giving [Mudbun](https://assetstore.unity.com/packages/tools/particles-effects/mudbun-volumetric-vfx-mesh-tool-177891) a hard look but I didn't purchase anything for this step. I downloaded the Demo of Mudbun and will test it out and see if I need it. It's $55 so that would MASSIVELY increase the budget at this point ^_^ So I really need to make sure I need it.
