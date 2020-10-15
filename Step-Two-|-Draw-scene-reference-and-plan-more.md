@@ -6,7 +6,7 @@
 
 * I'm using the set-piece because I'm going to build them out then follow my directing/cinematography instincts and setup and block shots like I would if I was doing a live action shoot. I'm doing it this way as the real-time nature of Unity allows me too.
 
-* I went a sat under a streetlight down the street from where I live and draw a rough thumbnail image for each set-piece on note cards. I choose an image from one of the scene that is going to take place in that set-piece. This is what they look like
+* I went and sat under a streetlight down the street from where I live and drew a rough thumbnail image for each set-piece on a note card. I chose an image from one of the scenes that is going to take place in that set-piece. This is what they look like
 
 ![Drawn note card image](https://github.com/mdotstrange/MDoll/raw/main/_images/Cards.jpg)
 
@@ -36,3 +36,5 @@
 * Besides drawing the set-piece reference images and adding new scenes etc. I'm still searching for models to use for the film + checking out features in the new tools I'm using to make this film.
 
 * The next thing I have to do is clean up my "construction list" spreadsheet and make sure everything I need to make the film is included there so I can create and collect it all.
+
+* You maybe be saying.. Wait?! What about the script and the storyboards?! This film has no dialogue so there is no script and I'm approaching it like a live action shoot so I don't need to storyboard every shot. When rendering is real time and costs nothing you can afford this kind of flexibility.
