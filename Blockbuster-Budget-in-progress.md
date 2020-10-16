@@ -18,3 +18,8 @@
 
 * **Step 2 Expenses**
 * $0 I'm giving [Mudbun](https://assetstore.unity.com/packages/tools/particles-effects/mudbun-volumetric-vfx-mesh-tool-177891) a hard look but I didn't purchase anything for this step. I downloaded the Demo of Mudbun and will test it out and see if I need it. It's $55 so that would MASSIVELY increase the budget at this point ^_^ So I really need to make sure I need it.
+
+***
+
+* **Step 3 Expenses**
+* $0 Testing things I already own and/or demo versions so nothing to buy at this time
