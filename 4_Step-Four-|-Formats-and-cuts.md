@@ -28,6 +28,8 @@ Here is my test Slate cutscene with the different things I'm testing
 
 * Here is an unlisted [Youtube video](https://www.youtube.com/watch?v=7chxOXXy7VM)  with my test clip I was working on today. 
 
+* The unprofessional instinct at this time is to want to rush forward and start building sets and modeling/animating characters BUT this is just the prototype stage. This test cutscene is the prototype for the whole film so I need to test things and work out how I'm going to do things before moving forward.
+
 Goodbye says M doll
 ![M doll waves](https://github.com/mdotstrange/MDoll/raw/main/_images/tester.png)
 
