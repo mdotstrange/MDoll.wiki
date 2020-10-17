@@ -23,3 +23,8 @@
 
 * **Step 3 Expenses**
 * $0 Testing things I already own and/or demo versions so nothing to buy at this time
+
+***
+
+* **Step 4 Expenses**
+* $0 Was testing things I already own (Slate, Puppetmaster, FinalIK) so didn't add to the mega buget today
