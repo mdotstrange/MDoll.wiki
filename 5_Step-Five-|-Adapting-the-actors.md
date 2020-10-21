@@ -22,7 +22,7 @@
 * Actor groups in Slate
 * ![](https://github.com/mdotstrange/MDoll/raw/main/_images/actors1.png)
 
-* As I was testing models I noticed artifacts in the Motion blur and didn't like the quality. This is the second Motion Blur I've tried. I tried the Motion Blur built into Unity Post Processing Stack and Keijiro's Motion Blur though they might be the same code.
+* As I was testing models I noticed artifacts in the Motion blur and didn't like the quality. This is the second Motion Blur I've tried. I tried the Motion Blur built into Unity Post Processing Stack and [Keijiro's](https://github.com/keijiro/KinoMotion) Motion Blur though they might be the same code.
 
 * [Amplify Motion Blur](https://github.com/AmplifyCreations/AmplifyMotion) is FAR superior and free so I'm going with this one has it has much more control.
 
