@@ -28,5 +28,7 @@
 
 * So I'm almost done adding the weirdo actors to this, though the last couple require the most work it shouldn't take more than 3 days to final the actors.
 
+* Also I started adding my work tasks [here](https://github.com/mdotstrange/MDoll/issues) so you can see what I'm doing if you want to.
+
 * Why is everyone looking at me?
 * ![](https://github.com/mdotstrange/MDoll/raw/main/_images/weirds.png)
