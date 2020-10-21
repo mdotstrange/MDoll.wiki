@@ -7,8 +7,10 @@
 * I'm using the Unity game engine to make the film and the final budget will be less than $2000 Usd
 * I'll do my best to document the process here.
 * Click the pages on the right side of this wiki to follow along!
+* I couldn't find any communities specific to realtime filmmaking so I made a discord [here](https://discord.gg/h7zcTnq)
 
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
+
 
 **FAQ**
 * _Why are you doing this?_
