@@ -7,6 +7,8 @@
 * I added on to the test action sequence with some more complex camera moves/cuts to really test the Motion Blur. I was on the cusp of exporting from Unity without motion blur and doing it in After Effects before I found a nice setting with Amplify motion.
 * I was also experimenting with some sword slash fx. I didn't add much but I don't need much to be satisfied with it. Effects are frosting on the cake and I don't like frosting so I focus on the cake.
 
+* I'm still here iterating on this test scene as this is the prototype for the whole film. I need to do by best to test ALL tools/techniques that will be used in the full film so there are no surprises when in production. I'm tweaking settings for things like motion blur so I don't have to tweak when in production. Production is about speed so we loop on this test scene until everything(practically) is known and solid.
+
 * Here's some images of the sequence as I couldn't be bothered to upload a video haha
 * ![](https://github.com/mdotstrange/MDoll/blob/main/_images/tailes.png)
 * ![](https://github.com/mdotstrange/MDoll/blob/main/_images/huh.png)
