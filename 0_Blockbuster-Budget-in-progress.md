@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $176.22usd
+## The films mega budget is currently $176.22 usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -37,4 +37,4 @@
 ***
 
 * **Step 6 Expenses**
-* $55 HUGE increase in the budget as I bought [Mudbun](https://assetstore.unity.com/?q=mudbun&orderBy=1)to use for some clay style actors
+* $55 HUGE increase in the budget as I bought [Mudbun](https://assetstore.unity.com/?q=mudbun&orderBy=1) to use for some clay style actors
