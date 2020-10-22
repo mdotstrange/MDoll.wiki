@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $121.22 usd
+## The films mega budget is currently $176.22usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -33,3 +33,8 @@
 
 * **Step 5 Expenses**
 * $9.98 I added some new scenes to the film where I'm going to use these two assets [toy boats](https://assetstore.unity.com/packages/3d/vehicles/sea/children-s-wooden-toys-boat-s-pack-97470) and a [doll house](https://assetstore.unity.com/packages/3d/props/children-s-wooden-toys-doll-s-house-pack-97443)
+
+***
+
+* **Step 6 Expenses**
+* $55 HUGE increase in the budget as I bought [Mudbun](https://assetstore.unity.com/?q=mudbun&orderBy=1)to use for some clay style actors
