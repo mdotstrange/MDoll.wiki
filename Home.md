@@ -9,7 +9,7 @@
 * Click the pages on the right side of this wiki to follow along!
 * I couldn't find any communities specific to realtime filmmaking so I made a discord [here](https://discord.gg/h7zcTnq)
 
-![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
+![M doll head](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollLogo1.png)
 
 
 **FAQ**
