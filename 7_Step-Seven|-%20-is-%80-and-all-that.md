@@ -4,7 +4,7 @@
 * I've only got 2 more actors to create now but these are slow as I saved the complex/unknown tasks for last
 * I made one of the two actors that will be made in Mudbun today. I'll make the other one tomorrow. The last two actors are modified versions of existing ones so it shouldn't take too long.
 * But I can already see production will start late, about 2 weeks late I reckon. No big deal as things are going good.
-* Added some impact and blood fx to my test scene and uploaded a video of it here.
+* Added some impact and blood fx to my test scene and uploaded a video of it [here](https://www.youtube.com/watch?v=jd1JnSgcis8).
 
 * ![](https://github.com/mdotstrange/MDoll/blob/main/_images/slash.png)
 
