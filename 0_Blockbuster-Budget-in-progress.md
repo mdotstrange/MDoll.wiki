@@ -38,3 +38,8 @@
 
 * **Step 6 Expenses**
 * $55 HUGE increase in the budget as I bought [Mudbun](https://assetstore.unity.com/?q=mudbun&orderBy=1) to use for some clay style actors
+
+***
+
+* **Step 7 Expenses**
+* $0 I was too busy working to buy anything.
