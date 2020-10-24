@@ -43,3 +43,8 @@
 
 * **Step 7 Expenses**
 * $0 I was too busy working to buy anything.
+
+***
+
+* **Step 8 Expenses**
+* $0 I added some free noise shaders from Github. There is so much good free stuff for Unity on Github 0_0
