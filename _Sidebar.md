@@ -1,1 +1,0 @@
-![](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollLogo1.png)
