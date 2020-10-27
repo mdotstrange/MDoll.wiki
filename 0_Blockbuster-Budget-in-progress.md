@@ -52,4 +52,4 @@
 ***
 
 * **Step 9 Expenses**
-* $30 I'm creating/collecting the props for the film. I bought this [asset](https://assetstore.unity.com/packages/3d/props/exterior/rubble-and-debris-modular-set-116330)as it has a lot pieces I can use to fill out sets.
+* $30 I'm creating/collecting the props for the film. I bought this [asset](https://assetstore.unity.com/packages/3d/props/exterior/rubble-and-debris-modular-set-116330) as it has a lot pieces I can use to fill out sets.
