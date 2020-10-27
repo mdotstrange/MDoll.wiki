@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $176.22 usd
+## The films mega budget is currently $206.22 usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -48,3 +48,8 @@
 
 * **Step 8 Expenses**
 * $0 I added some free noise shaders from Github. There is so much good free stuff for Unity on Github 0_0
+
+***
+
+* **Step 9 Expenses**
+* $30 I'm creating/collecting the props for the film. I bought this [asset](https://assetstore.unity.com/packages/3d/props/exterior/rubble-and-debris-modular-set-116330)as it has a lot pieces I can use to fill out sets.
