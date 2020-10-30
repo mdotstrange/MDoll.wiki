@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $206.22 usd
+## The films mega budget is currently $211.21usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -53,3 +53,8 @@
 
 * **Step 9 Expenses**
 * $30 I'm creating/collecting the props for the film. I bought this [asset](https://assetstore.unity.com/packages/3d/props/exterior/rubble-and-debris-modular-set-116330) as it has a lot pieces I can use to fill out sets.
+
+***
+
+* **Step 10 Expenses**
+* $4.99 I needed an ice cream cone for a model later in the game and this [asset](https://assetstore.unity.com/packages/3d/props/food/stylized-desserts-119751)also had cookies I needed for something else.
