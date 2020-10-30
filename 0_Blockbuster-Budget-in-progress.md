@@ -57,4 +57,4 @@
 ***
 
 * **Step 10 Expenses**
-* $4.99 I needed an ice cream cone for a model later in the game and this [asset](https://assetstore.unity.com/packages/3d/props/food/stylized-desserts-119751)also had cookies I needed for something else.
+* $4.99 I needed an ice cream cone for a model later in the game and this [asset](https://assetstore.unity.com/packages/3d/props/food/stylized-desserts-119751) also had cookies I needed for something else.
