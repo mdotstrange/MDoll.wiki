@@ -20,6 +20,8 @@
 * I'm not going for photo-realistic rendering obviously. I just go for interesting looks. I like mixing mediums/styles etc that is interesting to me.
 * You need confidence to make such decisions and these decisions can save you so much time, money and energy. I'll rather have an interesting/unique style that is cheap to do then a standard polished style that is a bitch to do. 
 
+* The decision I made to not include any dialogue for this film allows me to work much faster. Dialogue slows things down a lot 0_0
+
 * If you look at the shitty Scrivener screen capture posted above you'll notice some rough drawings on each one, those are just a reference for me. Now, the next step for each scene is for me to do a rough storyboard for each set piece. 
 
 * Initially I wasn't going to storyboard at all but now through testing I've seen that Slate starts slowing down when my cut-scenes get around thirty seconds long. I need to plan them out because slow performance destroys the ability to experiment and follow your intuition.
