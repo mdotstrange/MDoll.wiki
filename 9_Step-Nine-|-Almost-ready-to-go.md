@@ -31,3 +31,7 @@
 * So its as simple as that to make a film ^_^ Just need some imagination to thinking something up and some simple math to calculate your production time and some will power to see the work through.
 
 * The previous text was sort of a joke as we are at a low point of human imagination and will power. The math is there though...isn't it?
+
+* So the next steps are to storyboard and then build all the sets for the film. Building sets before storyboarding is not done because the storyboards might change things in the story etc.
+
+* ![](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollLogo1.png)
