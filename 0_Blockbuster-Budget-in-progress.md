@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $211.21usd
+## The films mega budget is currently $593.21 usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -58,3 +58,8 @@
 
 * **Step 10 Expenses**
 * $4.99 I needed an ice cream cone for a model later in the game and this [asset](https://assetstore.unity.com/packages/3d/props/food/stylized-desserts-119751) also had cookies I needed for something else.
+
+***
+
+* **Step 11 Expenses**
+* $382.00 After struggling with sluggish performance with my Cutscenes my friend helped me figure out my old 1050ti gpu is a bottleneck in my system. It was seriously frustrating working because of the slowdowns- there's a 2-5 second delay if I click anywhere in my cutscenes and I didn't want to make a whole movie like that 0_0 So I bought a Zotac 1070 ti to replace it. I'll get the new card in a few days. The benchmarks show it being about 2.5x faster then my current one.
