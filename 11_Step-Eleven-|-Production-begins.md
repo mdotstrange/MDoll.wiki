@@ -26,3 +26,4 @@
 
 * The future of humans had ended up being a very dark one. M doll will be a dark film that reflects this soulless, empty, degenerate world and the soulless, brainwashed, materialistic, degenerate humans that inhabit it.
 
+* So production has begun. Did I have a party or post about it on social media? No. Why not? Because starting is easy, any lazy, starry eyed fuck can start but few can actually finish and produce great quality. When it's finished I'll go on a nice little vacation with my wife to Japan, until then its work.
