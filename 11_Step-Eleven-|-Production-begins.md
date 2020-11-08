@@ -12,7 +12,7 @@
 
 * ![](https://github.com/mdotstrange/MDoll/raw/main/_images/subs.png)
 
-* My current workflow is very Dr. Frankenstein inspired or maybe Nightmare Puppeteer inspired? Here's a look at what parts of the this model come from where
+* My current workflow is very Dr. Frankenstein inspired or maybe [Nightmare Puppeteer](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) inspired? Here's a look at what parts of the this model come from where
 
 * ![](https://github.com/mdotstrange/MDoll/raw/main/_images/WorkflowExample.jpg)
 
