@@ -1,7 +1,7 @@
 ##  The making of "M Doll" an original animated feature film by M dot Strange
 ![The first M Doll Image](https://github.com/mdotstrange/MDoll/blob/main/_images/cover1.jpg)
 
-* Screen test clip [here](https://www.youtube.com/watch?v=41mC24YrveY) to get an idea of what I finna do son.
+* Screen test clip [here](https://www.youtube.com/watch?v=iN_OiuGonz0&feature=youtu.be) to get an idea of what I finna do son.
 
 * Hello, I'm [this person.](https://www.mdotstrange.com/) I make strange animated films, music, games and other things.
 * I've made three animated feature films mostly alone. One of them did [Sundance](https://www.nytimes.com/2007/01/22/business/media/22carr.html) and [all that stuff.](https://www.wired.com/2007/09/pl-screen-3/)
