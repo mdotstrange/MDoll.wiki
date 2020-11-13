@@ -1,4 +1,4 @@
-* I changed my mind about story-boarding as I go and have decided to rough board the whole film before proceeding with production. I've done this because I tend to change the film as I move forward on the boards. Film is a visual medium and the storyboards are the blue print but more than that, I don't know what the film is going to be until I visualize the sketch out the whole thing.
+* I changed my mind about storyboarding as I go and have decided to rough board the whole film before proceeding with production. I've done this because I tend to change the film as I move forward on the boards. Film is a visual medium and the storyboards are the blueprint but more than that, I don't know what the film is going to be until I visualize and sketch out the whole thing.
 
 * So if I were to produce a sequence early in the film then later through storyboarding I discover, add or remove something from the story it might change that earlier sequence which would mean I would have to redo the earlier parts.
 
