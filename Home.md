@@ -13,6 +13,7 @@
 * I'm using the Unity game engine to make the film and the final budget will be less than $2000 Usd
 * I'll do my best to document the process here.
 * Click the pages on the right side of this wiki to follow along!
+* **Questions? Comments?** Here's is the [Unity forum thread](https://forum.unity.com/threads/new-animated-feature-film-made-in-unity-m-doll.1007117/)
 * I couldn't find any communities specific to realtime filmmaking so I made a discord [here](https://discord.gg/h7zcTnq)
 
 ![M doll head](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollLogo1.png)
