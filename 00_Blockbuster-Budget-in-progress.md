@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $593.21 usd
+## The films mega budget is currently $684.18 usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -63,3 +63,8 @@
 
 * **Step 11 Expenses**
 * $382.00 After struggling with sluggish performance with my Cutscenes my friend helped me figure out my old 1050ti gpu is a bottleneck in my system. It was seriously frustrating working because of the slowdowns- there's a 2-5 second delay if I click anywhere in my cutscenes and I didn't want to make a whole movie like that 0_0 So I bought a Zotac 1070 ti to replace it. I'll get the new card in a few days. The benchmarks show it being about 2.5x faster then my current one.
+
+***
+
+* **Step 14 Expenses**
+* $90.97 The year end Unity asset store is on so I grabbed some assets I know I need for the film since I just finished story boarding. Most were %50 off, I also grabbed a $14 model off of Turbosquid I need for one of the sets. Here's the [Unity assets](https://github.com/mdotstrange/MDoll/raw/main/_images/assetBuysNov17.png) I bought
