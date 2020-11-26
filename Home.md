@@ -45,4 +45,4 @@
 * ![Eth address](https://github.com/mdotstrange/MDoll/raw/main/_images/eth.png)
 
 * _How can I contact you?_
-* **mdotstrange@gmail.com**
+* **michaeldotstrange@protonmail.com**
