@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $709.18usd
+## The films mega budget is currently $739.18usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -73,3 +73,5 @@
 
 * **Step 16 Expenses**
 * $25 Grabbed another [asset](https://assetstore.unity.com/packages/3d/animations/protector-animset-168737) on sale. I added two "bad guys" who don't use shields but instead have a weapon on their left wrist so I'll use this shield/sword animation set for them. 
+
+* $30 Got [this](https://assetstore.unity.com/packages/tools/utilities/grabbit-editor-physics-transforms-182328)asset to speed up placing objects but now its throwing errors in my scene 0_0
