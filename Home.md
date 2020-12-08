@@ -6,9 +6,6 @@
 * Hello, I'm [this person.](https://www.mdotstrange.com/) I make strange animated films, music, games and other things.
 * I've made three animated feature films mostly alone. One of them did [Sundance](https://www.nytimes.com/2007/01/22/business/media/22carr.html) and [all that stuff.](https://www.wired.com/2007/09/pl-screen-3/)
 
-* I make films, I don't own a phone. I don't "tweet". I make films. 
-* ![](https://github.com/mdotstrange/MDoll/raw/main/_images/The%20Director.jpg)
-
 * I'm making a new animated feature film called **"M Doll"**, it will be completed in 2021.
 * I'm using the Unity game engine to make the film and the final budget will be less than $2000 Usd
 * I'll do my best to document the process here.
