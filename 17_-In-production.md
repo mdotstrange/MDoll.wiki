@@ -20,6 +20,8 @@
 
 * Above is some saved scenes and fbx and anim files. I found it is faster and easier to just import new animation files as I need them instead of importing tons of them and then having to sort through them when I need them. I have a browser tab with Mixamo on it, I load in the character I'm using and tweak/download animations as I need them. I also bought a lot of specialty asset packs but most all of them are for combat.
 
+* I'm also using Ik components from Final IK to adapt the premade animations for how I want to use them. For example I need one actor to drag the dead body of another. I put the dead one into a Puppetmaster/Ragoll "dead" state and attached its hand to the other actors hand using FullBodyIK and a constraint. The actor doing the dragging also has an IK system on them- they are doing a walk animation but their arm/hand is constained to the ragdolls hand which makes it look like they are walking and dragging a dead body and you get all the cool physics extra stuff for free.
+
 * ![](https://github.com/mdotstrange/MDoll/blob/main/_images/SceneView.png)
 
 * Above shows how I organize my scenes in Unity. I found that when LIGHTS and FX are active the scenes really lag so I disable them when working and made it so the God class enables them when the scene is played.
