@@ -76,6 +76,8 @@
 
 * $30 Got [this](https://assetstore.unity.com/packages/tools/utilities/grabbit-editor-physics-transforms-182328) asset to speed up placing objects but now its throwing errors in my scene 0_0
 
+***
+
 * **Step 17 Expenses**
 * Unity is having ANOTHER year end sale so I got some more things I can use for the film
 * $35.99 I had the demo of [this asset](https://assetstore.unity.com/packages/3d/environments/destroyed-building-kit-173763) and got the full version for more variety 
