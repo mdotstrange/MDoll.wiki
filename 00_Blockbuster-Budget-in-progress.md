@@ -2,7 +2,7 @@
 ### I'll keep track of all the expenses for the making of the film here
 
 
-## The films mega budget is currently $739.18usd
+## The films mega budget is currently $843.66 usd
 ![M doll head](https://github.com/mdotstrange/MDoll/blob/main/_images/MDoll128.png?raw=true)
 
 ***
@@ -75,3 +75,12 @@
 * $25 Grabbed another [asset](https://assetstore.unity.com/packages/3d/animations/protector-animset-168737) on sale. I added two "bad guys" who don't use shields but instead have a weapon on their left wrist so I'll use this shield/sword animation set for them. 
 
 * $30 Got [this](https://assetstore.unity.com/packages/tools/utilities/grabbit-editor-physics-transforms-182328) asset to speed up placing objects but now its throwing errors in my scene 0_0
+
+* **Step 17 Expenses**
+* Unity is having ANOTHER year end sale so I got some more things I can use for the film
+* $35.99 I had the demo of [this asset](https://assetstore.unity.com/packages/3d/environments/destroyed-building-kit-173763) and got the full version for more variety 
+* $12.50 I was using particle systems for my ground fog, I added [this](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/atmospheric-height-fog-optimized-fog-shaders-for-consoles-mobile-143825) to fill the scenes out a bit more with fog 
+* $35 I got [this](https://assetstore.unity.com/packages/3d/animations/runner-action-animation-pack-153906) animation pack so I have more to choose form for movement animations instead of all mixamo
+* $20.99 There is a kaiju battle at the end of the film so I need some giant monster animations so I got [this](https://assetstore.unity.com/packages/3d/animations/giant-golem-anim-set-176573). I really want to get [this](https://assetstore.unity.com/packages/3d/animations/giant-monster-animset-67733) one too but at $50 it seems overpriced 0_0
+
+***
