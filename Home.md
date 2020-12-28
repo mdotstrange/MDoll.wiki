@@ -21,7 +21,7 @@
 * **Making animated feature films is really fun, even more fun in a game engine with realtime rendering + I'm tired of programming, so it would be nice to do a purely creative project.**
 
 * _What software tools are you using?_
-* **Unity 2019.4 LTS with the built-in render pipeline, Unity Recorder, Slate cutscene editor, Puppetmaster, FinalIk, MudBun, UMotion Pro, Cinema 4d, Adobe Premiere Pro**
+* **Unity 2019.4 LTS with the built-in render pipeline, Unity Recorder, Slate cutscene editor, Puppetmaster, FinalIk, MudBun, UMotion Pro, Cinema 4d, DaVinci Resolve**
 
 * _How long will this take you to complete?_
 * **4-6 months in total. So it will be complete by May 2021 at the latest. My last animated feature film "[I am Nightmare](https://www.youtube.com/watch?v=s1YX8-LegHs)" was 120 minutes long and took me 12 months to make using offline rendering and the slow production process that type of rendering requires.**
