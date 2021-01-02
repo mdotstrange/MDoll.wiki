@@ -1,5 +1,5 @@
 ##  The making of "M Doll" an original animated feature film by Imagination Rabbit
-![The first M Doll Image](https://github.com/mdotstrange/MDoll/blob/main/_images/cover1.jpg)
+![The first M Doll Image](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollBigSide.png)
 
 * Screen test clip [here](https://www.youtube.com/watch?v=_GMseKpiFXI) to get an idea of what we finna do son.
 
