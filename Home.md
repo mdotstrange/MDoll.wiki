@@ -8,23 +8,22 @@
 * I've made three animated feature films mostly alone. One of them did [Sundance](https://www.nytimes.com/2007/01/22/business/media/22carr.html) and [all that stuff.](https://www.wired.com/2007/09/pl-screen-3/)
 
 * I'm making a new animated feature film called **"M Doll"** with **Imagination Rabbit**, the film will be completed in 2021.
-* I'm using the Unity game engine to make the film and the final budget will be less than $2000 Usd
-* I'll do my best to document the process here.
+* We're using the Unity game engine to make the film and the final budget will be less than $1000 Usd **BUT** it will look like it cost $20,000,000 usd
+* We'll do our best to document the process here.
 * Click the pages on the right side of this wiki to follow along!
 * **Questions? Comments?** Here's is the [Unity forum thread](https://forum.unity.com/threads/new-animated-feature-film-made-in-unity-m-doll.1007117/)
-* I couldn't find any communities specific to realtime filmmaking so I made a discord [here](https://discord.gg/h7zcTnq)
 
 ![M doll head](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollLogo1.png)
 
 
 **FAQ**
 * _Why are you doing this?_
-* **Making animated feature films is really fun, even more fun in a game engine with realtime rendering + I'm tired of programming, so it would be nice to do a purely creative project.**
+* **Making animated feature films is really fun, even more fun in a game engine with realtime rendering + I'm tired of programming, so it would be nice to do a purely creative project with Imagination Rabbit.**
 
 * _What software tools are you using?_
-* **Unity 2019.4 LTS with the built-in render pipeline, Unity Recorder, Slate cutscene editor, Puppetmaster, FinalIk, MudBun, UMotion Pro, Cinema 4d, DaVinci Resolve**
+* **Unity 2019.4 LTS with the built-in render pipeline, Unity Recorder, Slate cutscene editor, Puppetmaster, FinalIk, MudBun, UMotion Pro, Cinema 4d, Premiere Pro**
 
-* _How long will this take you to complete?_
+* _How long will this take to complete?_
 * **4-6 months in total. So it will be complete by May 2021 at the latest. My last animated feature film "[I am Nightmare](https://www.youtube.com/watch?v=s1YX8-LegHs)" was 120 minutes long and took me 12 months to make using offline rendering and the slow production process that type of rendering requires.**
 
 * _Where did you learn how to do this?_
@@ -34,7 +33,7 @@
 * **It's pretty old and nothing fancy. I built my PC in 2013. Its got a 3770k with 32gb Ram + ~~GTX 1050 Ti~~ Replaced with a 1070 ti on 11-3-20 as the 1050 was too damn slow- running Windows 7.1 64 bit**
 
 * _Do you have a Patreon? Is there a way to donate to help make the film?_
-* **You can support the film by buying my game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) by donating using crypto below or by paying what you want for any of my bands music [here](https://rittoddottir.bandcamp.com/)**
+* **You can support the film by buying our game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) by donating using crypto below or by paying what you want for any of our bands music [here](https://rittoddottir.bandcamp.com/)**
 
 * Btc 3EfRiJDA3P6TjECqqQga1QzVw1xH9hfEZ3
 * ![Btc address](https://github.com/mdotstrange/MDoll/raw/main/_images/Btc.png)
@@ -42,5 +41,5 @@
 * Eth/Erc20 mdotstrange.eth
 * ![Eth address](https://github.com/mdotstrange/MDoll/raw/main/_images/eth.png)
 
-* _How can I contact you?_
+* _How can I contact Imagination Rabbit?_
 * **michaeldotstrange@protonmail.com**
