@@ -4,6 +4,7 @@
 * Screen test clip [here](https://www.youtube.com/watch?v=_GMseKpiFXI) to get an idea of what we finna do son.
 
 * Hello, I'm [this person.](https://www.mdotstrange.com/) I make strange animated films, music, games and other things.
+* I work for **Imagination Rabbit**, a micro studio made up of original independent creators.
 * I've made three animated feature films mostly alone. One of them did [Sundance](https://www.nytimes.com/2007/01/22/business/media/22carr.html) and [all that stuff.](https://www.wired.com/2007/09/pl-screen-3/)
 
 * I'm making a new animated feature film called **"M Doll"** with my company **Imagination Rabbit**, the film will be completed in 2021.
