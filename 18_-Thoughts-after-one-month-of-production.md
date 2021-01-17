@@ -21,6 +21,6 @@
 * I have a sound designer and composer waiting on me to provide them with material to start working. I've been so busy I haven't had the time to do that but I plan to do that tomorrow.
 * I'm working on the film Monday- Friday- Sat/Sun I do dev on Nightmare Puppeteer and work on other projects.
 * Once I'm done with the film I'm going to write a book + produce a VOD series about the way I'm making this film as now that I'm doing it- I can see that it can be very revolutionary 0_0 The quality/speed you can get at really low budgets is amazing 0_0
-* On my two three animated feature films I had small "render farms" and now with the way I'm doing things now my GPU is my render farm. Its faster and looks far better than what I was doing before. 
+* On my first two animated feature films I had small "render farms" and now with the way I'm doing things now my GPU is my render farm. Its faster and looks far better than what I was doing before. 
 * I'm already thinking about the film I'm going to make after this one. I alone can do two high quality animated feature films/year this way.  If I had a small team of 3-4 people I trained to produce animation in Unity we could do several animated features a year or an entire animated series in a year.
 * Animation micro studios are the way forward.
