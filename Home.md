@@ -31,7 +31,7 @@
 
 * _What kind of super powered PC are you making this with?_
 * **~~It's pretty old and nothing fancy. I built my PC in 2013. Its got a 3770k with 32gb Ram + GTX 1050 Ti Replaced with a 1070 ti on 11-3-20 as the 1050 was too damn slow- running Windows 7.1 64 bit~~**
-* Upgraded our workstation PC as we started production to AMD 3900x with 64gb Ram + GTX 3090 + m2 drives
+* **Upgraded our workstation PC as we started production to AMD 3900x with 64gb Ram + GTX 3090 + m2 drives**
 
 * _Do you have a Patreon? Is there a way to donate to help make the film?_
 * **You can support the film by buying our game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) by donating using crypto below or by paying what you want for any of our bands music [here](https://rittoddottir.bandcamp.com/)**
