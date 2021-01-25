@@ -27,7 +27,7 @@
 * **4-6 months in total. So it will be complete by May 2021 at the latest. My last animated feature film "[I am Nightmare](https://www.youtube.com/watch?v=s1YX8-LegHs)" was 120 minutes long and took me 12 months to make using offline rendering and the slow production process that type of rendering requires.**
 
 * _Where did you learn how to do this?_
-* **I've never even taken a film or animation class. I learned through making things, reading books and the using the internet.**
+* **I've never even taken a film or animation class. I learned through making things, reading books and the using the internet. We will be releasing a book + video series to share our new and innovative filmmaking techniques and perspectives to help others make big films on tiny budgets.**
 
 * _What kind of super powered PC are you making this with?_
 * **~~It's pretty old and nothing fancy. I built my PC in 2013. Its got a 3770k with 32gb Ram + GTX 1050 Ti Replaced with a 1070 ti on 11-3-20 as the 1050 was too damn slow- running Windows 7.1 64 bit~~**
