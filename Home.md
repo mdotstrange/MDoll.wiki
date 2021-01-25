@@ -1,11 +1,11 @@
 ##  The making of "M Doll" an original animated feature film by Imagination Rabbit
 ![The first M Doll Image](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollBigSide.png)
 
-* Screen test clip [here](https://www.youtube.com/watch?v=_GMseKpiFXI) to get an idea of what we finna do son.
+* Teaser trailer [here](https://www.youtube.com/watch?v=mm6djni0r0g) to get an idea of what we finna do son.
 
-* Hello, I'm [this person.](https://www.mdotstrange.com/) I make strange animated films, music, games and other things.
-* I work for **Imagination Rabbit**, a micro studio made up of original independent creators.
-* I've made three animated feature films mostly alone. One of them did [Sundance](https://www.nytimes.com/2007/01/22/business/media/22carr.html) and [all that stuff.](https://www.wired.com/2007/09/pl-screen-3/)
+* Hello, I was [this person.](https://www.mdotstrange.com/) I made strange animated films, music, games and other things.
+* I now work for **Imagination Rabbit**, a micro studio made up of original independent creators.
+* I made three animated feature films mostly alone. One of them did [Sundance](https://www.nytimes.com/2007/01/22/business/media/22carr.html) and [all that stuff.](https://www.wired.com/2007/09/pl-screen-3/)
 
 * I'm making a new animated feature film called **"M Doll"** with **Imagination Rabbit**, the film will be completed in 2021.
 * We're using the Unity game engine to make the film and the final budget will be less than $1000 Usd **BUT** it will look like it cost $20,000,000 usd
