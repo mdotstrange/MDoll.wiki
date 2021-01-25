@@ -21,7 +21,7 @@
 * **Making animated feature films is really fun, even more fun in a game engine with realtime rendering + I'm tired of programming, so it would be nice to do a purely creative project with Imagination Rabbit.**
 
 * _What software tools are you using?_
-* **Unity 2019.4 LTS with the built-in render pipeline, Unity Recorder, Slate cutscene editor, Puppetmaster, FinalIk, MudBun, UMotion Pro, Cinema 4d, Premiere Pro**
+* **Unity 2019.4 LTS with the built-in render pipeline, Unity Recorder, Slate cutscene editor, Puppetmaster, FinalIk, MudBun, UMotion Pro, Cinema 4d, Daz Studio, Substance Painter, Premiere Pro, Nuendo 11**
 
 * _How long will this take to complete?_
 * **4-6 months in total. So it will be complete by May 2021 at the latest. My last animated feature film "[I am Nightmare](https://www.youtube.com/watch?v=s1YX8-LegHs)" was 120 minutes long and took me 12 months to make using offline rendering and the slow production process that type of rendering requires.**
@@ -30,7 +30,8 @@
 * **I've never even taken a film or animation class. I learned through making things, reading books and the using the internet.**
 
 * _What kind of super powered PC are you making this with?_
-* **It's pretty old and nothing fancy. I built my PC in 2013. Its got a 3770k with 32gb Ram + ~~GTX 1050 Ti~~ Replaced with a 1070 ti on 11-3-20 as the 1050 was too damn slow- running Windows 7.1 64 bit**
+* **~~It's pretty old and nothing fancy. I built my PC in 2013. Its got a 3770k with 32gb Ram + GTX 1050 Ti Replaced with a 1070 ti on 11-3-20 as the 1050 was too damn slow- running Windows 7.1 64 bit~~**
+* Upgraded our workstation PC as we started production to AMD 3900x with 64gb Ram + GTX 3090 + m2 drives
 
 * _Do you have a Patreon? Is there a way to donate to help make the film?_
 * **You can support the film by buying our game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) by donating using crypto below or by paying what you want for any of our bands music [here](https://rittoddottir.bandcamp.com/)**
