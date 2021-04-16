@@ -1,7 +1,9 @@
 ##  The making of "M Doll" an original animated feature film by Imagination Rabbit
 ![The first M Doll Image](https://github.com/mdotstrange/MDoll/raw/main/_images/MdollBigSide.png)
 
-* Teaser trailer [here](https://www.youtube.com/watch?v=mm6djni0r0g) to get an idea of what we finna do son.
+* Teaser trailer [here](https://www.youtube.com/watch?v=xHz_pQWRAu8) to get an idea of what we finna do son.
+
+* **I'm no longer updating this page- new updates are [here](https://imaginationrabbit.substack.com/)**
 
 * Hello, I was [this person.](https://www.mdotstrange.com/) I made strange animated films, music, games and other things.
 * I now work for **Imagination Rabbit**, a micro studio made up of original independent creators.
