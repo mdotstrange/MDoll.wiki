@@ -36,7 +36,7 @@
 * **Upgraded our workstation PC as we started production to AMD 3900x with 64gb Ram + GTX 3090 + m2 drives**
 
 * _Do you have a Patreon? Is there a way to donate to help make the film?_
-* **You can support the film by buying our game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) by donating using crypto below or by paying what you want for any of our bands music [here](https://rittoddottir.bandcamp.com/)**
+* **You can support the film by buying our game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) or by  paying what you want for any of our bands music [here](https://rittoddottir.bandcamp.com/)**
 
 
 * _How can I contact Imagination Rabbit?_
