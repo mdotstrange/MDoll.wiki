@@ -38,11 +38,6 @@
 * _Do you have a Patreon? Is there a way to donate to help make the film?_
 * **You can support the film by buying our game that makes animations [on Steam](https://store.steampowered.com/app/1355310/Nightmare_Puppeteer/) by donating using crypto below or by paying what you want for any of our bands music [here](https://rittoddottir.bandcamp.com/)**
 
-* Btc 3EfRiJDA3P6TjECqqQga1QzVw1xH9hfEZ3
-* ![Btc address](https://github.com/mdotstrange/MDoll/raw/main/_images/Btc.png)
-
-* Eth/Erc20 mdotstrange.eth
-* ![Eth address](https://github.com/mdotstrange/MDoll/raw/main/_images/eth.png)
 
 * _How can I contact Imagination Rabbit?_
 * **michaeldotstrange@protonmail.com**
